@@ -1,4 +1,57 @@
->caja 1*1:1m:1P
--2:caja 1*1
--3:caja 1*1
-+1:caja 1*1
+((0)×((0)+(0)))
+>nora 20*60:1.44m, 12P
++91
+>andano plata 20*60:1.44m, 12p
++105
+>nogal humo 31*60:1.68m, 9p
++135
+>nogal almendra 31*60:1.68m, 9p
++120
+-28
+>bondex intaco:4m
++26
+-10
+-5
+>bondex estandar
++33
+>bondex super fuerte:4m
++5
+-4
+>bondex premiun
++29
+-4
+-10
+-4
+-5
+-5
+>manhtan 59*59:2.44m, 7p
++10
+>alder 46*46: 1.90m, 9p
++175
+>hacienda floor tile 60*60:1.80m, 5p
++150
+-18
+>baño edesa
++2
+>baño fv
++6
+>chopa 46*46: 9p, 1.90m
++11
+>alpuano 46*46:1.90m, 9p
++85
+>empore artico
++1
+>galicia 46*46: 1.90m, 9p
++37
+-3
+-5
+-5
+>saloni broun 45*45:12p, 2.43m
++201
+>opera 60*60:1.44m, 4p
++45
+>palermo 46*46:1.9m, 9p
++105
+-103
+>artica blanco 61*61: 1.86m, 5p
++41
